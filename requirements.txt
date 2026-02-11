@@ -1,0 +1,2 @@
+# Python dependencies for intake QC pipeline
+pandas
